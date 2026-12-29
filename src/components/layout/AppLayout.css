@@ -1,0 +1,98 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-layout__skip {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  color: #173c32;
+  transform: translateY(-200%);
+}
+
+.app-layout__skip:focus {
+  transform: translateY(0);
+}
+
+.app-layout__header {
+  border-bottom: 1px solid #dce5e1;
+  background: #ffffff;
+}
+
+.app-layout__header-inner,
+.app-layout__main {
+  width: min(72rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.app-layout__header-inner {
+  padding-block: 1rem;
+}
+
+.app-layout__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.app-layout__brand-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.75rem;
+  background: #17634c;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.app-layout__brand-name {
+  color: #173c32;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.app-layout__brand-caption {
+  color: #52645d;
+  font-size: 0.875rem;
+}
+
+.app-layout__main {
+  padding-block: 2rem;
+}
+
+.app-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.app-navigation button {
+  padding: 0.625rem 1rem;
+  border: 1px solid #17634c;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  color: #17634c;
+  font-weight: 600;
+}
+
+.app-navigation button[aria-current="page"] {
+  background: #17634c;
+  color: #ffffff;
+}
+
+@media (max-width: 40rem) {
+  .app-layout__main {
+    padding-block: 1.25rem;
+  }
+
+  .app-layout__brand-name {
+    font-size: 1rem;
+  }
+}

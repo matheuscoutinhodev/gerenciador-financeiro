@@ -1,0 +1,113 @@
+.report-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.report-actions__button {
+  min-height: 2.75rem;
+  padding: 0.625rem 1rem;
+  border: 1px solid #17634c;
+  border-radius: 0.5rem;
+  background: #17634c;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.report-actions__button:hover:not(:disabled) {
+  background: #124b3a;
+}
+
+.report-actions__button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.report-actions__count {
+  color: #52645d;
+  font-size: 0.875rem;
+}
+
+.print-report {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 15mm;
+  }
+
+  :root,
+  body {
+    min-width: 0;
+    min-height: 0;
+    background: #ffffff;
+    color: #000000;
+  }
+
+  .app-layout,
+  .app-layout__main,
+  .dashboard {
+    display: block;
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .app-layout__skip,
+  .app-layout__header,
+  .app-navigation,
+  .toast-viewport,
+  .dashboard > :not(.print-report) {
+    display: none !important;
+  }
+
+  .print-report {
+    display: block;
+    font-size: 10pt;
+    color: #000000;
+  }
+
+  .print-report h1 {
+    margin-bottom: 0.5rem;
+    color: #000000;
+    font-size: 18pt;
+  }
+
+  .print-report__summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-block: 1rem;
+    font-weight: 700;
+  }
+
+  .print-report table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+  }
+
+  .print-report th,
+  .print-report td {
+    padding: 0.4rem;
+    border: 1px solid #777777;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+
+  .print-report th:last-child,
+  .print-report td:last-child {
+    text-align: right;
+  }
+
+  .print-report thead {
+    display: table-header-group;
+  }
+
+  .print-report tr {
+    break-inside: avoid;
+  }
+}

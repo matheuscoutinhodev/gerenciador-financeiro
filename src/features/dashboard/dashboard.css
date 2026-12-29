@@ -1,0 +1,64 @@
+.dashboard {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.dashboard__cards {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 15rem), 1fr)
+  );
+  gap: 1rem;
+}
+
+.dashboard-card {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border: 1px solid #dce5e1;
+  border-top: 4px solid var(--card-accent);
+  border-radius: 1rem;
+  background: #ffffff;
+}
+
+.dashboard-card h2 {
+  color: #52645d;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.dashboard-card p {
+  color: var(--card-accent);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-card--income {
+  --card-accent: #15803d;
+}
+
+.dashboard-card--expense {
+  --card-accent: #b91c1c;
+}
+
+.dashboard-card--balance {
+  --card-accent: #17634c;
+}
+
+.dashboard-card .dashboard-card__negative {
+  color: #b91c1c;
+}
+
+.dashboard__count {
+  color: #52645d;
+}
+
+.dashboard__notice {
+  padding: 1rem;
+  border: 1px dashed #aabbb3;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  color: #52645d;
+}

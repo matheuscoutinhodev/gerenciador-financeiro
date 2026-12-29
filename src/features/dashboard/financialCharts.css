@@ -1,0 +1,78 @@
+.financial-charts {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 22rem), 1fr)
+  );
+  gap: 1rem;
+  align-items: start;
+}
+
+.financial-chart {
+  min-width: 0;
+  padding: 1.5rem;
+  border: 1px solid #dce5e1;
+  border-radius: 1rem;
+  background: #ffffff;
+}
+
+.financial-chart h2 {
+  margin-bottom: 1.25rem;
+  color: #173c32;
+  font-size: 1.125rem;
+}
+
+.financial-chart__list {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.financial-chart__item {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.financial-chart__label {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+  color: #172b25;
+  overflow-wrap: anywhere;
+}
+
+.financial-chart__track {
+  width: 100%;
+  height: 0.875rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e8eeeb;
+}
+
+.financial-chart__bar {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.financial-chart__bar--income {
+  background: #15803d;
+}
+
+.financial-chart__bar--expense {
+  background: #b91c1c;
+}
+
+.financial-chart__percentage,
+.financial-chart__empty {
+  color: #52645d;
+  font-size: 0.875rem;
+}
+
+.financial-chart__empty {
+  padding: 1rem;
+  border: 1px dashed #aabbb3;
+  border-radius: 0.75rem;
+}
